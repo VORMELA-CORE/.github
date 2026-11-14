@@ -30,7 +30,7 @@ The profile reads like an architectural index. It combines a few ideas from Awww
 | Loader-as-typography row | Emotion Agency | The hero's baseline counts `000% → 100%` while "Possibility is expanding… please hold" resolves to "takes shape" |
 | Index meta rows and ledgers | Signal-A, Obys *GRIDS* | Small-caps rows of `(01) · Label · (01 / 05)` and the numbered principles ledger |
 | Parenthetical numbering, wide-set headlines | Creative Reference Library | `/Position`, `/Principles` and the other section headers |
-| Format as content, giant cropped type | Obys *FORMAT* | The **MORE** band: tagline type cut by an Architectural Crop, with a bronze lens moving across it |
+| Format as content, giant cropped type | Obys *FORMAT* | The **MORE** band: tagline type cut by an Architectural Crop, with a jade lens moving across it |
 | Ruled lists, bordered structure | Mecha | Tables, the services band and the ecosystem frame |
 
 The brand's own motion signature, **Expansion**, connects them. Nested Frames draw outward from the mark in the hero and converge on the logo in the footer.
@@ -38,7 +38,7 @@ The brand's own motion signature, **Expansion**, connects them. Nested Frames dr
 ## Brand compliance
 
 - **Logo:** master geometry is embedded unchanged. In the hero, the mark's three original blades slide in and settle into the exact approved artwork. Nothing is redrawn, recoloured or effected.
-- **Palette:** only the six locked colours. Bronze is used for text only on Obsidian (6.96:1). In light mode, accent text switches to Botanical Green (5.15:1), because bronze on ivory is decorative only.
+- **Palette:** Malachite, the website palette since 14 Nov 2026 (night #07110D, bone #F5F5EF, deep green #0E3B2E, jade #1E9E6A, jade bright #34C489, lime #C6F04E). Bright jade is the accent on dark; in light mode accent text uses jade text #0F6B45 for AA contrast. Logo masters in `source/logo/` are the Malachite masters from the website repo (`public/brand/logo/`).
 - **Type:** Manrope only, embedded in each SVG as base64 WOFF2 so it renders on GitHub.
 - **Motion:** each animation plays once and holds. The finished frame is the base CSS state, so `prefers-reduced-motion` shows the final composition straight away.
 - **Claims:** no invented products, clients, metrics or contact details. Product slots read *Reserved* until a real product launches. Add a public email only after the mailbox exists.

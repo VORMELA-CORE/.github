@@ -9,7 +9,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-    <img alt="Vormela Core — Make More Possible. A product-led technology company." src="assets/hero-dark.svg" width="100%">
+    <img alt="Vormela Core — Make More Possible. ERP and Frappe, SaaS products, custom software and AI." src="assets/hero-dark.svg" width="100%">
   </picture>
 </a>
 
@@ -18,7 +18,7 @@
   &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
   <a href="#01--position"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/growth-dark.svg"><img src="assets/icons/growth-light.svg" width="16" height="16" alt=""></picture>&nbsp;Position</a>
   &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
-  <a href="#03--ecosystem"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/database-dark.svg"><img src="assets/icons/database-light.svg" width="16" height="16" alt=""></picture>&nbsp;Ecosystem</a>
+  <a href="#03--pillars"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/database-dark.svg"><img src="assets/icons/database-light.svg" width="16" height="16" alt=""></picture>&nbsp;Pillars</a>
   &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
   <a href="#04--system"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/document-dark.svg"><img src="assets/icons/document-light.svg" width="16" height="16" alt=""></picture>&nbsp;System</a>
   &nbsp;&nbsp;&nbsp;·&nbsp;&nbsp;&nbsp;
@@ -35,11 +35,11 @@
 
 <a id="01--position"></a>
 
-<h2>We create intelligent technology solutions that help businesses operate, evolve and achieve more.</h2>
+<h2>Vormela Core is a technology company that builds SaaS products, custom software and Frappe/ERPNext systems for growing businesses in the UK, Europe, the Gulf and the US.</h2>
 
-Vormela Core is a **product-led technology company**, built on a ten-to-twenty-year horizon. We make proprietary software, business systems and intelligent solutions, and we apply AI where it is genuinely useful, not as decoration.
+We replace spreadsheets, group chats and copy-paste with systems shaped around how a company actually works, then support them after launch. We build like a product company, because we ship our own products too, and we apply AI where it is genuinely useful, not as decoration.
 
-Our products carry their own names and share one foundation. This organisation is where that foundation is built in the open.
+Practical, sourced guides on ERPNext cost, hosting, migration, upgrades, integrations and AI: [vormelacore.com/insights](https://www.vormelacore.com/insights). Based in Lahore, Pakistan.
 
 <table>
   <tr>
@@ -111,15 +111,15 @@ export const review = {
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/section-03-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/section-03-light.svg">
-  <img alt="03 — Ecosystem. One parent. Many products. One coherent system." src="assets/section-03-dark.svg" width="100%">
+  <img alt="03 — Pillars. Three pillars. One core." src="assets/section-03-dark.svg" width="100%">
 </picture>
 
-<a id="03--ecosystem"></a>
+<a id="03--pillars"></a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-light.svg">
-  <img alt="Architecture: Vormela Core as corporate parent framing three reserved product slots, each labelled 'a product by Vormela Core', above a services band led by the corporate brand." src="assets/ecosystem-dark.svg" width="100%">
+  <img alt="Vormela Core's three pillars: ERP and Frappe (ERPNext, custom Frappe apps), SaaS (Vormela Orbit CRM, in development) and custom software and AI automation, with Labs at the core." src="assets/ecosystem-dark.svg" width="100%">
 </picture>
 
 Every product we ship carries its own name **and** the same endorsement, so you always know whose craft is behind it:
@@ -132,7 +132,7 @@ Every product we ship carries its own name **and** the same endorsement, so you 
 ```
 
 > [!NOTE]
-> The slots above are empty on purpose. Products and public repositories are listed here when they launch, never before.
+> The first product, **Vormela Orbit** (a CRM for growing sales teams), is in development. Products and public repositories are listed here when they launch, never before.
 
 <br>
 
@@ -147,7 +147,7 @@ Every product we ship carries its own name **and** the same endorsement, so you 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/palette-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/palette-light.svg">
-  <img alt="Palette sized by usage: Obsidian #111315, Warm Ivory #F0EDE5, Graphite #292E30, Stone Grey #777D7B, Botanical Green #52685A, Muted Bronze #B69A70." src="assets/palette-dark.svg" width="100%">
+  <img alt="Malachite palette sized by usage: Night #07110D, Bone #F5F5EF, Deep green #0E3B2E, Jade #1E9E6A, Jade bright #34C489, Lime #C6F04E." src="assets/palette-dark.svg" width="100%">
 </picture>
 
 <table>
@@ -159,12 +159,12 @@ Every product we ship carries its own name **and** the same endorsement, so you 
     </td>
     <td width="33%" valign="top">
       <sub>(B)&nbsp;&nbsp;TYPE</sub><br><br>
-      <b>Manrope</b>, 400 to 800<br>
-      One family across product, code and brand. Sentence case. Clear hierarchy.
+      <b>Manrope</b>, JetBrains Mono, Instrument Serif<br>
+      Manrope for everything, mono for labels, serif italic for emphasis. Sentence case.
     </td>
     <td width="33%" valign="top">
       <sub>(C)&nbsp;&nbsp;VOICE</sub><br><br>
-      <b>Intelligent. Refined. Confident.</b><br>
+      <b>A calm senior engineer.</b><br>
       Professional authority with human warmth. Short sentences that say what they mean.
     </td>
   </tr>
@@ -175,16 +175,18 @@ Every product we ship carries its own name **and** the same endorsement, so you 
 
 ```css
 :root {
-  /* Colour — hierarchy, not equality */
-  --vc-obsidian:        #111315;  /* primary corporate dark  */
-  --vc-warm-ivory:      #F0EDE5;  /* primary light / inverse */
-  --vc-graphite:        #292E30;  /* supporting dark neutral */
-  --vc-stone-grey:      #777D7B;  /* supporting neutral      */
-  --vc-botanical-green: #52685A;  /* growth accent           */
-  --vc-muted-bronze:    #B69A70;  /* scarce premium accent   */
+  /* Colour — Malachite (vormelacore.com, light + dark) */
+  --vc-night:        #07110D;  /* dark canvas            */
+  --vc-bone:         #F5F5EF;  /* light canvas           */
+  --vc-deep-green:   #0E3B2E;  /* brand secondary        */
+  --vc-jade:         #1E9E6A;  /* brand primary          */
+  --vc-jade-bright:  #34C489;  /* accent on dark         */
+  --vc-lime:         #C6F04E;  /* signal, used sparingly */
 
   /* Type */
   --vc-font: "Manrope", system-ui, sans-serif;
+  --vc-mono: "JetBrains Mono", ui-monospace, monospace;
+  --vc-serif: "Instrument Serif", Georgia, serif;
   --vc-display: 700 64px/1.05 var(--vc-font);
   --vc-h1:      700 48px/1.1  var(--vc-font);
   --vc-h2:      700 36px/1.15 var(--vc-font);
@@ -212,7 +214,7 @@ Every product we ship carries its own name **and** the same endorsement, so you 
     <td width="25%" valign="top"><sub>(01)&nbsp;&nbsp;WEB</sub><br><br><a href="https://vormelacore.com"><b>vormelacore.com</b></a><br>The front door.</td>
     <td width="25%" valign="top"><sub>(02)&nbsp;&nbsp;FOLLOW</sub><br><br><b>Watch this org</b><br>New repositories appear here first.</td>
     <td width="25%" valign="top"><sub>(03)&nbsp;&nbsp;BUILD</sub><br><br><b>Issues &amp; discussions</b><br>Open on each public repository.</td>
-    <td width="25%" valign="top"><sub>(04)&nbsp;&nbsp;STATUS</sub><br><br><b>Building</b><br>The first public work is in progress.</td>
+    <td width="25%" valign="top"><sub>(04)&nbsp;&nbsp;STATUS</sub><br><br><b>Building</b><br>Vormela Orbit (CRM) is in development.</td>
   </tr>
 </table>
 
