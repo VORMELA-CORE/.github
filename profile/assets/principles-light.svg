@@ -15,56 +15,56 @@
 @keyframes converge{from{transform:scale(1.45);opacity:0}to{transform:none;opacity:1}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
-<rect width="1280" height="688" fill="#F0EDE5"/>
-<text class="t cap fade" x="72" y="50" font-size="17" fill="#111315" fill-opacity=".72" text-anchor="start" style="animation-delay:0.00s">(Index)</text><text class="t cap fade" x="200" y="50" font-size="17" fill="#111315" fill-opacity=".72" text-anchor="start" style="animation-delay:0.08s">Experience principle</text><text class="t cap fade" x="1208" y="50" font-size="17" fill="#111315" fill-opacity=".72" text-anchor="end" style="animation-delay:0.16s">Keyword</text><path class="draw" pathLength="1" d="M72 74H1208" stroke="#111315" stroke-opacity=".22" stroke-width="1" style="animation-delay:0.00s"/>
+<rect width="1280" height="688" fill="#F5F5EF"/>
+<text class="t cap fade" x="72" y="50" font-size="17" fill="#07110D" fill-opacity=".72" text-anchor="start" style="animation-delay:0.00s">(Index)</text><text class="t cap fade" x="200" y="50" font-size="17" fill="#07110D" fill-opacity=".72" text-anchor="start" style="animation-delay:0.08s">Experience principle</text><text class="t cap fade" x="1208" y="50" font-size="17" fill="#07110D" fill-opacity=".72" text-anchor="end" style="animation-delay:0.16s">Keyword</text><path class="draw" pathLength="1" d="M72 74H1208" stroke="#07110D" stroke-opacity=".22" stroke-width="1" style="animation-delay:0.00s"/>
 
 <clipPath id="r0"><rect x="0" y="102" width="1280" height="72"/></clipPath>
 <g clip-path="url(#r0)"><g class="rise" style="animation-delay:0.35s;animation-duration:1s">
-<text class="t" x="72" y="146" font-size="19" font-weight="600" fill="#52685A">01</text>
-<text class="t" x="200" y="148" font-size="30" font-weight="600" letter-spacing="-.4" fill="#111315">Clarity before decoration</text>
-<text class="t cap" x="1208" y="146" font-size="16" fill="#111315" fill-opacity=".62" text-anchor="end">/ Clarity</text>
+<text class="t" x="72" y="146" font-size="19" font-weight="600" fill="#0F6B45">01</text>
+<text class="t" x="200" y="148" font-size="30" font-weight="600" letter-spacing="-.4" fill="#07110D">Clarity before decoration</text>
+<text class="t cap" x="1208" y="146" font-size="16" fill="#07110D" fill-opacity=".62" text-anchor="end">/ Clarity</text>
 </g></g>
-<path class="draw" pathLength="1" d="M72 176H1208" stroke="#111315" stroke-opacity=".18" style="animation-delay:0.25s"/>
+<path class="draw" pathLength="1" d="M72 176H1208" stroke="#07110D" stroke-opacity=".18" style="animation-delay:0.25s"/>
 <clipPath id="r1"><rect x="0" y="182" width="1280" height="72"/></clipPath>
 <g clip-path="url(#r1)"><g class="rise" style="animation-delay:0.47s;animation-duration:1s">
-<text class="t" x="72" y="226" font-size="19" font-weight="600" fill="#52685A">02</text>
-<text class="t" x="200" y="228" font-size="30" font-weight="600" letter-spacing="-.4" fill="#111315">Purpose before novelty</text>
-<text class="t cap" x="1208" y="226" font-size="16" fill="#111315" fill-opacity=".62" text-anchor="end">/ Purpose</text>
+<text class="t" x="72" y="226" font-size="19" font-weight="600" fill="#0F6B45">02</text>
+<text class="t" x="200" y="228" font-size="30" font-weight="600" letter-spacing="-.4" fill="#07110D">Purpose before novelty</text>
+<text class="t cap" x="1208" y="226" font-size="16" fill="#07110D" fill-opacity=".62" text-anchor="end">/ Purpose</text>
 </g></g>
-<path class="draw" pathLength="1" d="M72 256H1208" stroke="#111315" stroke-opacity=".18" style="animation-delay:0.37s"/>
+<path class="draw" pathLength="1" d="M72 256H1208" stroke="#07110D" stroke-opacity=".18" style="animation-delay:0.37s"/>
 <clipPath id="r2"><rect x="0" y="262" width="1280" height="72"/></clipPath>
 <g clip-path="url(#r2)"><g class="rise" style="animation-delay:0.59s;animation-duration:1s">
-<text class="t" x="72" y="306" font-size="19" font-weight="600" fill="#52685A">03</text>
-<text class="t" x="200" y="308" font-size="30" font-weight="600" letter-spacing="-.4" fill="#111315">Useful innovation over technology theatre</text>
-<text class="t cap" x="1208" y="306" font-size="16" fill="#111315" fill-opacity=".62" text-anchor="end">/ Utility</text>
+<text class="t" x="72" y="306" font-size="19" font-weight="600" fill="#0F6B45">03</text>
+<text class="t" x="200" y="308" font-size="30" font-weight="600" letter-spacing="-.4" fill="#07110D">Useful innovation over technology theatre</text>
+<text class="t cap" x="1208" y="306" font-size="16" fill="#07110D" fill-opacity=".62" text-anchor="end">/ Utility</text>
 </g></g>
-<path class="draw" pathLength="1" d="M72 336H1208" stroke="#111315" stroke-opacity=".18" style="animation-delay:0.49s"/>
+<path class="draw" pathLength="1" d="M72 336H1208" stroke="#07110D" stroke-opacity=".18" style="animation-delay:0.49s"/>
 <clipPath id="r3"><rect x="0" y="342" width="1280" height="72"/></clipPath>
 <g clip-path="url(#r3)"><g class="rise" style="animation-delay:0.71s;animation-duration:1s">
-<text class="t" x="72" y="386" font-size="19" font-weight="600" fill="#52685A">04</text>
-<text class="t" x="200" y="388" font-size="30" font-weight="600" letter-spacing="-.4" fill="#111315">Confidence without arrogance</text>
-<text class="t cap" x="1208" y="386" font-size="16" fill="#111315" fill-opacity=".62" text-anchor="end">/ Character</text>
+<text class="t" x="72" y="386" font-size="19" font-weight="600" fill="#0F6B45">04</text>
+<text class="t" x="200" y="388" font-size="30" font-weight="600" letter-spacing="-.4" fill="#07110D">Confidence without arrogance</text>
+<text class="t cap" x="1208" y="386" font-size="16" fill="#07110D" fill-opacity=".62" text-anchor="end">/ Character</text>
 </g></g>
-<path class="draw" pathLength="1" d="M72 416H1208" stroke="#111315" stroke-opacity=".18" style="animation-delay:0.61s"/>
+<path class="draw" pathLength="1" d="M72 416H1208" stroke="#07110D" stroke-opacity=".18" style="animation-delay:0.61s"/>
 <clipPath id="r4"><rect x="0" y="422" width="1280" height="72"/></clipPath>
 <g clip-path="url(#r4)"><g class="rise" style="animation-delay:0.83s;animation-duration:1s">
-<text class="t" x="72" y="466" font-size="19" font-weight="600" fill="#52685A">05</text>
-<text class="t" x="200" y="468" font-size="30" font-weight="600" letter-spacing="-.4" fill="#111315">Premium through restraint, consistency and craft</text>
-<text class="t cap" x="1208" y="466" font-size="16" fill="#111315" fill-opacity=".62" text-anchor="end">/ Craft</text>
+<text class="t" x="72" y="466" font-size="19" font-weight="600" fill="#0F6B45">05</text>
+<text class="t" x="200" y="468" font-size="30" font-weight="600" letter-spacing="-.4" fill="#07110D">Premium through restraint, consistency and craft</text>
+<text class="t cap" x="1208" y="466" font-size="16" fill="#07110D" fill-opacity=".62" text-anchor="end">/ Craft</text>
 </g></g>
-<path class="draw" pathLength="1" d="M72 496H1208" stroke="#111315" stroke-opacity=".18" style="animation-delay:0.73s"/>
+<path class="draw" pathLength="1" d="M72 496H1208" stroke="#07110D" stroke-opacity=".18" style="animation-delay:0.73s"/>
 <clipPath id="r5"><rect x="0" y="502" width="1280" height="72"/></clipPath>
 <g clip-path="url(#r5)"><g class="rise" style="animation-delay:0.95s;animation-duration:1s">
-<text class="t" x="72" y="546" font-size="19" font-weight="600" fill="#52685A">06</text>
-<text class="t" x="200" y="548" font-size="30" font-weight="600" letter-spacing="-.4" fill="#111315">A connected ecosystem with clear product identities</text>
-<text class="t cap" x="1208" y="546" font-size="16" fill="#111315" fill-opacity=".62" text-anchor="end">/ Ecosystem</text>
+<text class="t" x="72" y="546" font-size="19" font-weight="600" fill="#0F6B45">06</text>
+<text class="t" x="200" y="548" font-size="30" font-weight="600" letter-spacing="-.4" fill="#07110D">A connected ecosystem with clear product identities</text>
+<text class="t cap" x="1208" y="546" font-size="16" fill="#07110D" fill-opacity=".62" text-anchor="end">/ Ecosystem</text>
 </g></g>
-<path class="draw" pathLength="1" d="M72 576H1208" stroke="#111315" stroke-opacity=".18" style="animation-delay:0.85s"/>
+<path class="draw" pathLength="1" d="M72 576H1208" stroke="#07110D" stroke-opacity=".18" style="animation-delay:0.85s"/>
 <clipPath id="r6"><rect x="0" y="582" width="1280" height="72"/></clipPath>
 <g clip-path="url(#r6)"><g class="rise" style="animation-delay:1.07s;animation-duration:1s">
-<text class="t" x="72" y="626" font-size="19" font-weight="600" fill="#52685A">07</text>
-<text class="t" x="200" y="628" font-size="30" font-weight="600" letter-spacing="-.4" fill="#111315">Long-term credibility over short-term hype</text>
-<text class="t cap" x="1208" y="626" font-size="16" fill="#111315" fill-opacity=".62" text-anchor="end">/ Longevity</text>
+<text class="t" x="72" y="626" font-size="19" font-weight="600" fill="#0F6B45">07</text>
+<text class="t" x="200" y="628" font-size="30" font-weight="600" letter-spacing="-.4" fill="#07110D">Long-term credibility over short-term hype</text>
+<text class="t cap" x="1208" y="626" font-size="16" fill="#07110D" fill-opacity=".62" text-anchor="end">/ Longevity</text>
 </g></g>
-<path class="draw" pathLength="1" d="M72 656H1208" stroke="#111315" stroke-opacity=".18" style="animation-delay:0.97s"/>
+<path class="draw" pathLength="1" d="M72 656H1208" stroke="#07110D" stroke-opacity=".18" style="animation-delay:0.97s"/>
 </svg>

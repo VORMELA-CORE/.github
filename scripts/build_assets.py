@@ -32,18 +32,23 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "source"
 OUT = ROOT / "profile" / "assets"
 
-# ── Locked palette ────────────────────────────────────────────────────────────
-OBSIDIAN = "#111315"
-IVORY = "#F0EDE5"
-BRONZE = "#B69A70"
-GREEN = "#52685A"
-GRAPHITE = "#292E30"
-STONE = "#777D7B"
+# ── Palette: Malachite (website v2, brand/tokens/direction-b.css) ─────────────
+# Variable names are kept from the original bronze build so the layout code is
+# unchanged; the values are the live website palette since 14 Nov 2026.
+OBSIDIAN = "#07110D"   # Night: dark canvas
+IVORY = "#F5F5EF"      # Bone: light canvas
+BRONZE = "#34C489"     # Jade (bright): accent on dark
+GREEN = "#0F6B45"      # Jade (text): accent text on light, AA
+GRAPHITE = "#14241D"   # Raised dark surface
+STONE = "#7A827E"      # Neutral 500
+DEEP = "#0E3B2E"       # Deep green: brand secondary
+JADE = "#1E9E6A"       # Jade: brand primary
+LIME = "#C6F04E"       # Lime: signal, used sparingly
 
 THEMES = {
     "dark": dict(
         bg=OBSIDIAN, fg=IVORY, line=BRONZE,
-        # bronze on obsidian = 6.96:1 (AA) → usable for text
+        # jade on night passes AA for text
         accent=BRONZE,
         tonal=GRAPHITE, tonal_op=1.0,
         logo_primary="vormela-core_primary_full-colour-for-dark-bg.svg",
@@ -51,7 +56,7 @@ THEMES = {
     ),
     "light": dict(
         bg=IVORY, fg=OBSIDIAN, line=BRONZE,
-        # bronze on ivory is decorative only (2.29:1) → green (5.15:1) for text
+        # bright jade on bone is decorative only → jade-text for text
         accent=GREEN,
         tonal=OBSIDIAN, tonal_op=0.07,
         logo_primary="vormela-core_primary_full-colour-for-light-bg.svg",
@@ -207,7 +212,7 @@ def hero(T: dict, theme: str) -> str:
 <g clip-path="url(#cv)">{''.join(frames)}</g>
 {mark}
 {meta_row(T, 56, [(72, '(001)', 'start'), (232, 'Vormela Core', 'start'), (520, 'Organisation profile', 'start'), (840, 'Index / GitHub', 'start'), (1208, '(2026)', 'end')], 82)}
-<text class="t fade" x="72" y="336" font-size="22" font-weight="500" fill="{fg}" fill-opacity=".72" style="animation-delay:1.5s">(A product-led technology company)</text>
+<text class="t fade" x="72" y="336" font-size="22" font-weight="500" fill="{fg}" fill-opacity=".72" style="animation-delay:1.5s">(ERP &amp; Frappe · SaaS products · Custom software &amp; AI)</text>
 <clipPath id="l1"><rect x="0" y="360" width="900" height="114"/></clipPath>
 <clipPath id="l2"><rect x="0" y="478" width="900" height="118"/></clipPath>
 <g clip-path="url(#l1)"><g class="rise" style="animation-delay:1.65s">
@@ -231,7 +236,7 @@ def hero(T: dict, theme: str) -> str:
     return doc(
         W, H, "Vormela Core — Make More Possible.",
         "Vormela Core's three-blade mark sits inside nested architectural frames that expand outward. "
-        "Headline: Make More Possible. Subline: A product-led technology company.",
+        "Headline: Make More Possible. Subline: ERP and Frappe, SaaS products, custom software and AI.",
         css, body, weights=(500, 700, 800),
     )
 
@@ -240,7 +245,7 @@ def hero(T: dict, theme: str) -> str:
 SECTIONS = [
     ("01", "Position", "What we are building,", "and what we will not become."),
     ("02", "Principles", "Seven rules we design by,", "in product, code and brand."),
-    ("03", "Ecosystem", "One parent. Many products.", "One coherent system."),
+    ("03", "Pillars", "Three pillars.", "One core."),
     ("04", "System", "The visual language,", "documented in the open."),
     ("05", "Signal", "Where to find us,", "and how to follow along."),
 ]
@@ -302,13 +307,13 @@ def crop_band(T: dict) -> str:
 <text class="t cap" x="{lx}" y="{ly - 10}" font-size="15" fill="{T['accent']}">Fig. 01 — Architectural crop</text></g>
 <text class="t fade" x="72" y="44" font-size="26" font-weight="700" fill="{fg}" style="animation-delay:.9s">Make</text>
 <text class="t cap fade" x="1208" y="42" font-size="17" fill="{fg}" fill-opacity=".72" text-anchor="end" style="animation-delay:1s">Expanding possibilities</text>
-<text class="t cap fade" x="72" y="360" font-size="17" fill="{fg}" fill-opacity=".72" style="animation-delay:1.1s">Connected ecosystem · Forward identity</text>
+<text class="t cap fade" x="72" y="360" font-size="17" fill="{fg}" fill-opacity=".72" style="animation-delay:1.1s">Three pillars · One core</text>
 <text class="t fade" x="1208" y="362" font-size="26" font-weight="700" fill="{fg}" text-anchor="end" style="animation-delay:1.2s">Possible.</text>
 """
     return doc(
         W, H, "Make More Possible.",
         "The word MORE set very large and cropped by an architectural frame, read with 'Make' above and "
-        "'Possible.' below. A bronze crop window slides across the word.",
+        "'Possible.' below. A jade crop window slides across the word.",
         css, body, weights=(500, 700, 800),
     )
 
@@ -357,12 +362,12 @@ def ledger(T: dict) -> str:
 
 # ── 5. Palette as Expanding Planes ───────────────────────────────────────────
 PALETTE = [
-    ("Obsidian", OBSIDIAN, "Primary corporate dark", 0.31, IVORY),
-    ("Warm Ivory", IVORY, "Primary light / inverse", 0.24, OBSIDIAN),
-    ("Graphite", GRAPHITE, "Supporting dark", 0.16, IVORY),
-    ("Stone Grey", STONE, "Supporting neutral", 0.12, OBSIDIAN),
-    ("Botanical Green", GREEN, "Growth accent", 0.095, IVORY),
-    ("Muted Bronze", BRONZE, "Scarce premium accent", 0.075, OBSIDIAN),
+    ("Night", OBSIDIAN, "Dark canvas", 0.31, IVORY),
+    ("Bone", IVORY, "Light canvas", 0.24, OBSIDIAN),
+    ("Deep green", DEEP, "Brand secondary", 0.16, IVORY),
+    ("Jade", JADE, "Brand primary", 0.12, OBSIDIAN),
+    ("Jade bright", BRONZE, "Accent on dark", 0.095, OBSIDIAN),
+    ("Lime", LIME, "Signal, sparingly", 0.075, OBSIDIAN),
 ]
 
 
@@ -390,9 +395,9 @@ def palette(T: dict) -> str:
         x += w + gap
     body = f"""
 <rect width="{W}" height="{H}" fill="{T['bg']}"/>
-{meta_row(T, 50, [(72, '(Palette)', 'start'), (232, 'Hierarchy, not equality', 'start'), (1208, 'Six colours · locked', 'end')], 74)}
+{meta_row(T, 50, [(72, '(Palette)', 'start'), (232, 'Hierarchy, not equality', 'start'), (1208, 'Malachite · light + dark', 'end')], 74)}
 {''.join(planes)}
-<text class="t cap fade" x="72" y="452" font-size="15" fill="{fg}" fill-opacity=".62" style="animation-delay:1.4s">Plane width = share of use. Obsidian leads · bronze stays scarce.</text>
+<text class="t cap fade" x="72" y="452" font-size="15" fill="{fg}" fill-opacity=".62" style="animation-delay:1.4s">Plane width = share of use. Night and bone lead · lime stays scarce.</text>
 """
     alt = "Colour palette shown as planes sized by usage: " + "; ".join(f"{n} {h} ({r})" for n, h, r, _, _ in PALETTE) + "."
     return doc(W, H, "Vormela Core palette", alt, "", body, weights=(500, 600, 700))
@@ -404,6 +409,11 @@ def ecosystem(T: dict) -> str:
     fg = T["fg"]
     slots = []
     sw, sh, sy = 344, 262, 214
+    pillars = [
+        ("pillar / 01", "ERP &amp; Frappe", "ERPNext, custom Frappe apps"),
+        ("pillar / 02", "SaaS", "Vormela Orbit CRM, in development"),
+        ("pillar / 03", "Software", "Custom software &amp; AI automation"),
+    ]
     for i in range(3):
         sx = 100 + i * (sw + 24)
         d = 1.0 + i * 0.22
@@ -415,32 +425,32 @@ def ecosystem(T: dict) -> str:
         )
         slots.append(f"""{inner}
 <g class="fade" style="animation-delay:{d + .45:.2f}s">
-<text class="t" x="{sx + 44}" y="{sy + 66}" font-size="17" font-weight="600" letter-spacing=".6" fill="{T['accent']}">a-product / {i + 1:02d}</text>
-<text class="t" x="{sx + 42}" y="{sy + 150}" font-size="44" font-weight="700" letter-spacing="-1" fill="{fg}">Reserved<tspan class="caret" fill="{T['line']}">_</tspan></text>
-<text class="t" x="{sx + 44}" y="{sy + 214}" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72">a product by Vormela Core</text></g>""")
+<text class="t" x="{sx + 44}" y="{sy + 66}" font-size="17" font-weight="600" letter-spacing=".6" fill="{T['accent']}">{pillars[i][0]}</text>
+<text class="t" x="{sx + 42}" y="{sy + 150}" font-size="44" font-weight="700" letter-spacing="-1" fill="{fg}">{pillars[i][1]}<tspan class="caret" fill="{T['line']}">_</tspan></text>
+<text class="t" x="{sx + 44}" y="{sy + 214}" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72">{pillars[i][2]}</text></g>""")
     css = """
 .caret{animation:blink 1s steps(1,end) 1.8s 5 both}
 @keyframes blink{0%{opacity:1}50%{opacity:0}}
 """
     body = f"""
 <rect width="{W}" height="{H}" fill="{T['bg']}"/>
-{meta_row(T, 50, [(72, '(Architecture)', 'start'), (272, 'Endorsed brand model', 'start'), (1208, '(Status: building)', 'end')], 74)}
+{meta_row(T, 50, [(72, '(Architecture)', 'start'), (272, 'Three pillars, one core', 'start'), (1208, '(Status: building)', 'end')], 74)}
 <path class="draw" pathLength="1" d="{rect_path(72, 100, 1136, 494)}" fill="none" stroke="{fg}" stroke-opacity=".35" stroke-width="1.25" style="animation-delay:.2s;animation-duration:1.8s"/>
 <g class="fade" style="animation-delay:.6s">
 <text class="t" x="100" y="146" font-size="26" font-weight="700" fill="{fg}">Vormela Core</text>
-<text class="t" x="100" y="176" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72">Corporate parent · centralised governance · one canonical system</text></g>
+<text class="t" x="100" y="176" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72">Technology company · UK, Europe, the Gulf and the US</text></g>
 {logo('vormela-core_mark_bronze.svg', 1110, 124, 70, 'fade', 'animation-delay:.8s')}
 {''.join(slots)}
 <g class="fade" style="animation-delay:1.9s">
 <path d="M100 518H1180" stroke="{fg}" stroke-opacity=".2"/>
-<text class="t" x="100" y="560" font-size="20" font-weight="600" fill="{fg}">Services</text>
-<text class="t" x="232" y="560" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72">Led by the corporate brand, focused on business problems and outcomes.</text></g>
-<text class="t fade" x="72" y="634" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72" style="animation-delay:2.1s">Slots are reserved on purpose. A product is named here only when it is real.</text>
+<text class="t" x="100" y="560" font-size="20" font-weight="600" fill="{fg}">Labs</text>
+<text class="t" x="232" y="560" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72">At the core: research, AI automation and open-source work that feeds every pillar.</text></g>
+<text class="t fade" x="72" y="634" font-size="18" font-weight="500" fill="{fg}" fill-opacity=".72" style="animation-delay:2.1s">Products are listed here when they launch. Vormela Orbit is in development.</text>
 """
     return doc(
-        W, H, "Vormela Core ecosystem",
-        "Architecture diagram: Vormela Core as corporate parent framing three reserved product slots, each "
-        "labelled 'a product by Vormela Core', above a services band led by the corporate brand.",
+        W, H, "Vormela Core pillars",
+        "Diagram: Vormela Core framing its three pillars: ERP and Frappe (ERPNext, custom Frappe apps), "
+        "SaaS (Vormela Orbit CRM, in development) and software (custom software and AI automation), above Labs at the core.",
         css, body, weights=(500, 600, 700),
     )
 

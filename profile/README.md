@@ -21,6 +21,12 @@
 
 ## Our products
 
+### [Vormela Fleet: car rental and fleet management for ERPNext](https://www.vormelacore.com/products/vormela-fleet)
+
+Free, open-source car rental and fleet software for ERPNext v16: reservations, contracts, inspections, invoicing, deposits and maintenance. MIT licence.
+
+**[Product page](https://www.vormelacore.com/products/vormela-fleet)** · [Source on GitHub](https://github.com/VORMELA-CORE/vormela_fleet)
+
 ### [DictaFox: free, private voice typing](https://www.vormelacore.com/products/dictafox)
 
 Free voice dictation for Windows, macOS and Linux. Speak and the text is typed into any app. Speech runs on your computer, with no account.
